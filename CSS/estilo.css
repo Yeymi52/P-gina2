@@ -1,0 +1,86 @@
+body{
+
+  background: url("../IMAGENES/fondo\ c.m");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+a{
+font-size: 30px;
+text-decoration: none;
+margin: 30px;
+background: rgba(255, 0, 212, 0.795);
+padding: 15px;
+display:inline-block;
+color:rgba(165, 42, 42, 0.795);
+box-shadow: 8px 8px 8px;
+}
+
+a:hover{
+box-shadow: 4px 4px 4px;
+background: #551ac4ab;
+color:rgba(220, 20, 60, 0.795)
+}
+
+a:active{
+box-shadow: none;
+background: #0ee266c7;
+color:rgba(139, 0, 139, 0.692)
+}
+
+div{
+width:75%;
+background-color:rgba(197, 112, 197, 0.38);
+margin: 25px;
+padding: 15px;
+border:5px solid #9f41d696;
+}
+
+
+h1{
+
+  color:blue;
+  text-align: center;
+  font-size: 45px;
+  font-family: "Arial"
+
+}
+
+h2{
+
+color:brown;
+text-align: left;
+font-size: 35px;
+font-family: "Arial";
+
+}
+
+h3{
+
+color:cyan;
+text-align: left;
+font-size: 25px;
+font-family: "arial";
+
+}
+P{
+
+color: rgb(81, 66, 218);
+text-align: justify;
+font-size: 18px;
+font-family: "Arial";
+
+
+}
+
+img{
+
+width: 350px;
+height: 260px;
+margin: 25px;
+align-items: center;
+border-radius: 50px;
+border: 15px solid #1e9aec9d;
+}
+

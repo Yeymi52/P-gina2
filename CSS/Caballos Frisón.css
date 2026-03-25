@@ -1,0 +1,84 @@
+body{
+
+  background: url("../IMAGENES/frison\ animado.png!f305cw");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+a{
+font-size: 30px;
+text-decoration: none;
+margin: 30px;
+background: rgba(23, 164, 199, 0.795);
+padding: 15px;
+display:inline-block;
+color:rgba(30, 8, 158, 0.795);
+box-shadow: 8px 8px 8px;
+}
+
+a:hover{
+box-shadow: 4px 4px 4px;
+background: #1ac428ab;
+color:rgba(220, 93, 20, 0.795)
+}
+
+a:active{
+box-shadow: none;
+background: #094703c7;
+color:rgba(30, 248, 95, 0.788)
+}
+
+div{
+width:75%;
+background-color:rgba(189, 41, 189, 0.644);
+margin: 25px;
+padding: 15px;
+border:5px solid #5c41d6a6;
+}
+
+h1{
+
+  color:rgb(19, 153, 170);
+  text-align: center;
+  font-size: 45px;
+  font-family: "Arial"
+
+}
+
+h2{
+
+color:mediumslateblue;
+text-align: left;
+font-size: 35px;
+font-family: "Arial";
+
+}
+
+h3{
+
+color:mediumpurple;
+text-align: left;
+font-size: 25px;
+font-family: "arial";
+
+}
+P{
+
+color: rgba(31, 12, 199, 0.52);
+text-align: justify;
+font-size: 18px;
+font-family: "Arial";
+
+
+}
+
+img{
+
+width: 350px;
+height: 260px;
+margin: 25px;
+align-items: center;
+border-radius: 50px;
+border: 15px solid #ec1ebfc4;
+}

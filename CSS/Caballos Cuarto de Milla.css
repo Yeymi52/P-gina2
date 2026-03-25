@@ -1,0 +1,85 @@
+body{
+
+  background: url("../IMAGENES/C.\ de\ milla\ animado.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+a{
+font-size: 30px;
+text-decoration: none;
+margin: 30px;
+background: rgba(13, 142, 182, 0.795);
+padding: 15px;
+display:inline-block;
+color:rgba(37, 7, 146, 0.795);
+box-shadow: 8px 8px 8px;
+}
+
+a:hover{
+box-shadow: 4px 4px 4px;
+background: #bb196acb;
+color:rgba(20, 180, 220, 0.795)
+}
+
+a:active{
+box-shadow: none;
+background: #09c728c7;
+color:rgba(7, 54, 14, 0.692)
+}
+
+div{
+width:75%;
+background-color:rgba(112, 184, 197, 0.418);
+margin: 25px;
+padding: 15px;
+border:5px solid #41d6a98c;
+}
+
+
+h1{
+
+  color:darkolivegreen;;
+  text-align: center;
+  font-size: 45px;
+  font-family: "Arial"
+
+}
+
+h2{
+
+color:gold;
+text-align: left;
+font-size: 35px;
+font-family: "Arial";
+
+}
+
+h3{
+
+color:maroon;
+text-align: left;
+font-size: 25px;
+font-family: "arial";
+
+}
+P{
+
+color: rgba(66, 218, 99, 0.774);
+text-align: justify;
+font-size: 18px;
+font-family: "Arial";
+
+
+}
+
+img{
+
+width: 350px;
+height: 260px;
+margin: 25px;
+align-items: center;
+border-radius: 50px;
+border: 15px solid #ec1e2fb9;
+}
